@@ -1,0 +1,25 @@
+# Conda/virtual env inside the project
+env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.key
+
+# Editor/OS
+.vscode/
+.DS_Store
+
+# Large data and model files
+data/raw/
+*.csv
+*.h5
+*.pkl
+*.pt
+*.pth
